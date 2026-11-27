@@ -1,0 +1,3 @@
+﻿  Source.cpp
+D:\lab8\2 изм\Source.cpp(125,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  2 изм.vcxproj -> D:\lab8\2 изм\x64\Debug\2 изм.exe
